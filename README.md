@@ -40,16 +40,6 @@ ML Developer | Data Science | Agentic AI
 
 ---
 
-## 📈 GitHub Stats & Contributions
-
-![Piyush's GitHub stats](https://github-readme-stats.vercel.app/api?username=piyushhh-glitch&show_icons=true&theme=dark&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=piyushhh-glitch&theme=dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=piyushhh-glitch&layout=compact&theme=dark&hide_border=true)
-
----
-
 ## 📌 Repositories
 
 🔗 [Machine Learning Journey](https://github.com/piyushhh-glitch/Machine_Learning) — End-to-end ML practice covering supervised & unsupervised algorithms, real datasets, SQL analytics, web scraping, and projects like the CreditWise Loan System.
