@@ -1,56 +1,46 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,100:00C4CC&height=160&section=header&animation=fadeIn" alt="Animated blue header" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3776AB&center=true&vCenter=true&width=700&lines=Data+Scientist;AI+Engineer;Agentic+AI+Developer;Building+Intelligent+Applications" alt="Typing animation" />
-</p>
-
 # Hi, I'm Piyush 👋
 
 **Data Scientist | AI Engineer | Agentic AI**
 
-I build machine learning applications and agentic AI systems, with a focus on practical tools for working with data.
-
-My work includes machine learning, deep learning, NLP, computer vision, generative AI, retrieval-augmented generation, and multi-agent workflows. I also enjoy taking ideas from prototype to deployment using cloud services, containers, APIs, and production-ready engineering practices.
+I build practical AI applications and agentic AI systems that combine machine learning, generative AI, and data to solve real-world problems.
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img alt="Python" title="Python" height="38" src="https://cdn.simpleicons.org/python/3776AB" />
-  <img alt="SQL / MySQL" title="SQL / MySQL" height="38" src="https://cdn.simpleicons.org/mysql/4479A1" />
-  <img alt="NumPy" title="NumPy" height="38" src="https://cdn.simpleicons.org/numpy/013243" />
-  <img alt="Pandas" title="Pandas" height="38" src="https://cdn.simpleicons.org/pandas/150458" />
-  <img alt="Matplotlib" title="Matplotlib" height="38" src="https://cdn.simpleicons.org/matplotlib/11557C" />
-  <img alt="Seaborn" title="Seaborn" height="38" src="https://cdn.simpleicons.org/seaborn/3776AB" />
-  <img alt="Scikit-learn" title="Scikit-learn" height="38" src="https://cdn.simpleicons.org/scikitlearn/F7931E" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" />
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
+  <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white" />
+  <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-3776AB?style=flat&logo=python&logoColor=white" />
+  <img alt="Scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
 </p>
 
 <p align="center">
-  <img alt="PyTorch" title="PyTorch" height="38" src="https://cdn.simpleicons.org/pytorch/EE4C2C" />
-  <img alt="LangChain" title="LangChain" height="38" src="https://cdn.simpleicons.org/langchain/1C3C3C" />
-  <img alt="LangGraph" title="LangGraph" height="38" src="https://cdn.simpleicons.org/langgraph/1C3C3C" />
-  <img alt="MCP / FastMCP" title="MCP / FastMCP" height="38" src="https://img.shields.io/badge/MCP--FastMCP-5A45FF?style=flat" />
-  <img alt="Docker" title="Docker" height="38" src="https://cdn.simpleicons.org/docker/2496ED" />
-  <img alt="Kubernetes" title="Kubernetes" height="38" src="https://cdn.simpleicons.org/kubernetes/326CE5" />
-  <img alt="GitHub Actions" title="GitHub Actions" height="38" src="https://cdn.simpleicons.org/githubactions/2088FF" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" />
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white" />
+  <img alt="MCP / FastMCP" src="https://img.shields.io/badge/MCP--FastMCP-5A45FF?style=flat" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" />
+  <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white" />
 </p>
 
 <p align="center">
-  <img alt="AWS" title="AWS" height="38" src="https://cdn.simpleicons.org/amazonaws/232F3E" />
-  <img alt="Amazon Bedrock" title="Amazon Bedrock" height="38" src="https://cdn.simpleicons.org/amazonbedrock/232F3E" />
-  <img alt="AWS Step Functions" title="AWS Step Functions" height="38" src="https://cdn.simpleicons.org/awsstepfunctions/FF4F8B" />
-  <img alt="AWS Lambda" title="AWS Lambda" height="38" src="https://cdn.simpleicons.org/awslambda/FF9900" />
-  <img alt="Amazon S3" title="Amazon S3" height="38" src="https://cdn.simpleicons.org/amazons3/569A31" />
-  <img alt="Amazon EC2" title="Amazon EC2" height="38" src="https://cdn.simpleicons.org/amazonec2/FF9900" />
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white" />
+  <img alt="Amazon Bedrock" src="https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=flat&logo=amazonaws&logoColor=white" />
+  <img alt="AWS Step Functions" src="https://img.shields.io/badge/AWS%20Step%20Functions-FF4F8B?style=flat&logo=awsstepfunctions&logoColor=white" />
+  <img alt="AWS Lambda" src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat&logo=awslambda&logoColor=white" />
+  <img alt="Amazon S3" src="https://img.shields.io/badge/Amazon%20S3-569A31?style=flat&logo=amazons3&logoColor=white" />
+  <img alt="Amazon EC2" src="https://img.shields.io/badge/Amazon%20EC2-FF9900?style=flat&logo=amazonec2&logoColor=white" />
 </p>
 
 <p align="center">
-  <img alt="Flask" title="Flask" height="38" src="https://cdn.simpleicons.org/flask/000000" />
-  <img alt="Streamlit" title="Streamlit" height="38" src="https://cdn.simpleicons.org/streamlit/FF4B4B" />
-  <img alt="Supabase" title="Supabase" height="38" src="https://cdn.simpleicons.org/supabase/3FCF8E" />
-  <img alt="Git" title="Git" height="38" src="https://cdn.simpleicons.org/git/F05032" />
-  <img alt="GitHub" title="GitHub" height="38" src="https://cdn.simpleicons.org/github/181717" />
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" />
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
 </p>
 
 ## 📌 Featured Projects
