@@ -1,10 +1,18 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,100:00C4CC&height=160&section=header&animation=fadeIn" alt="Animated blue header" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3776AB&center=true&vCenter=true&width=700&lines=Data+Scientist;AI+Engineer;Agentic+AI+Developer;Building+Intelligent+Applications" alt="Typing animation" />
+</p>
+
 # Hi, I'm Piyush 👋
 
-**Data Scientist | AI Engineer | Agentic AI Developer**
+**Data Scientist | AI Engineer | Agentic AI**
 
-I am a Data Scientist and AI Engineer who enjoys turning data and modern AI techniques into practical, reliable applications. I build machine learning and deep learning solutions, agentic AI systems, intelligent APIs, and data-focused tools that solve real-world problems.
+I build machine learning applications and agentic AI systems, with a focus on practical tools for working with data.
 
-My work spans exploratory data analysis, predictive modeling, NLP, computer vision, generative AI, retrieval-augmented generation, and multi-agent workflows. I also enjoy taking ideas from prototype to deployment using cloud services, containers, APIs, and production-ready engineering practices.
+My work includes machine learning, deep learning, NLP, computer vision, generative AI, retrieval-augmented generation, and multi-agent workflows. I also enjoy taking ideas from prototype to deployment using cloud services, containers, APIs, and production-ready engineering practices.
 
 ## 🛠️ Tech Stack
 
@@ -17,6 +25,7 @@ My work spans exploratory data analysis, predictive modeling, NLP, computer visi
   <img alt="Seaborn" title="Seaborn" height="38" src="https://cdn.simpleicons.org/seaborn/3776AB" />
   <img alt="Scikit-learn" title="Scikit-learn" height="38" src="https://cdn.simpleicons.org/scikitlearn/F7931E" />
 </p>
+
 <p align="center">
   <img alt="PyTorch" title="PyTorch" height="38" src="https://cdn.simpleicons.org/pytorch/EE4C2C" />
   <img alt="LangChain" title="LangChain" height="38" src="https://cdn.simpleicons.org/langchain/1C3C3C" />
@@ -26,6 +35,7 @@ My work spans exploratory data analysis, predictive modeling, NLP, computer visi
   <img alt="Kubernetes" title="Kubernetes" height="38" src="https://cdn.simpleicons.org/kubernetes/326CE5" />
   <img alt="GitHub Actions" title="GitHub Actions" height="38" src="https://cdn.simpleicons.org/githubactions/2088FF" />
 </p>
+
 <p align="center">
   <img alt="AWS" title="AWS" height="38" src="https://cdn.simpleicons.org/amazonaws/232F3E" />
   <img alt="Amazon Bedrock" title="Amazon Bedrock" height="38" src="https://cdn.simpleicons.org/amazonbedrock/232F3E" />
@@ -34,6 +44,7 @@ My work spans exploratory data analysis, predictive modeling, NLP, computer visi
   <img alt="Amazon S3" title="Amazon S3" height="38" src="https://cdn.simpleicons.org/amazons3/569A31" />
   <img alt="Amazon EC2" title="Amazon EC2" height="38" src="https://cdn.simpleicons.org/amazonec2/FF9900" />
 </p>
+
 <p align="center">
   <img alt="Flask" title="Flask" height="38" src="https://cdn.simpleicons.org/flask/000000" />
   <img alt="Streamlit" title="Streamlit" height="38" src="https://cdn.simpleicons.org/streamlit/FF4B4B" />
