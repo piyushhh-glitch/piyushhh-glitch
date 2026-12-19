@@ -1,37 +1,45 @@
 # Hi, I'm Piyush 👋
 
-**AI Engineer | Data Science | Agentic AI**
+**Data Scientist | AI Engineer | Agentic AI Developer**
 
-I build machine learning applications and agentic AI systems, with a focus on practical tools for working with data.
+I am a Data Scientist and AI Engineer who enjoys turning data and modern AI techniques into practical, reliable applications. I build machine learning and deep learning solutions, agentic AI systems, intelligent APIs, and data-focused tools that solve real-world problems.
+
+My work spans exploratory data analysis, predictive modeling, NLP, computer vision, generative AI, retrieval-augmented generation, and multi-agent workflows. I also enjoy taking ideas from prototype to deployment using cloud services, containers, APIs, and production-ready engineering practices.
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
-  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
-  <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white" />
-  <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-3776AB?style=flat&logo=python&logoColor=white" />
-  <img alt="Scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
+  <img alt="Python" title="Python" height="38" src="https://cdn.simpleicons.org/python/3776AB" />
+  <img alt="SQL / MySQL" title="SQL / MySQL" height="38" src="https://cdn.simpleicons.org/mysql/4479A1" />
+  <img alt="NumPy" title="NumPy" height="38" src="https://cdn.simpleicons.org/numpy/013243" />
+  <img alt="Pandas" title="Pandas" height="38" src="https://cdn.simpleicons.org/pandas/150458" />
+  <img alt="Matplotlib" title="Matplotlib" height="38" src="https://cdn.simpleicons.org/matplotlib/11557C" />
+  <img alt="Seaborn" title="Seaborn" height="38" src="https://cdn.simpleicons.org/seaborn/3776AB" />
+  <img alt="Scikit-learn" title="Scikit-learn" height="38" src="https://cdn.simpleicons.org/scikitlearn/F7931E" />
 </p>
 <p align="center">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
-  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" />
-  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white" />
-  <img alt="MCP / FastMCP" src="https://img.shields.io/badge/MCP-FastMCP-5A45FF?style=flat" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" />
-  <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white" />
+  <img alt="PyTorch" title="PyTorch" height="38" src="https://cdn.simpleicons.org/pytorch/EE4C2C" />
+  <img alt="LangChain" title="LangChain" height="38" src="https://cdn.simpleicons.org/langchain/1C3C3C" />
+  <img alt="LangGraph" title="LangGraph" height="38" src="https://cdn.simpleicons.org/langgraph/1C3C3C" />
+  <img alt="MCP / FastMCP" title="MCP / FastMCP" height="38" src="https://img.shields.io/badge/MCP--FastMCP-5A45FF?style=flat" />
+  <img alt="Docker" title="Docker" height="38" src="https://cdn.simpleicons.org/docker/2496ED" />
+  <img alt="Kubernetes" title="Kubernetes" height="38" src="https://cdn.simpleicons.org/kubernetes/326CE5" />
+  <img alt="GitHub Actions" title="GitHub Actions" height="38" src="https://cdn.simpleicons.org/githubactions/2088FF" />
 </p>
 <p align="center">
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white" />
-  <img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" />
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
+  <img alt="AWS" title="AWS" height="38" src="https://cdn.simpleicons.org/amazonaws/232F3E" />
+  <img alt="Amazon Bedrock" title="Amazon Bedrock" height="38" src="https://cdn.simpleicons.org/amazonbedrock/232F3E" />
+  <img alt="AWS Step Functions" title="AWS Step Functions" height="38" src="https://cdn.simpleicons.org/awsstepfunctions/FF4F8B" />
+  <img alt="AWS Lambda" title="AWS Lambda" height="38" src="https://cdn.simpleicons.org/awslambda/FF9900" />
+  <img alt="Amazon S3" title="Amazon S3" height="38" src="https://cdn.simpleicons.org/amazons3/569A31" />
+  <img alt="Amazon EC2" title="Amazon EC2" height="38" src="https://cdn.simpleicons.org/amazonec2/FF9900" />
+</p>
+<p align="center">
+  <img alt="Flask" title="Flask" height="38" src="https://cdn.simpleicons.org/flask/000000" />
+  <img alt="Streamlit" title="Streamlit" height="38" src="https://cdn.simpleicons.org/streamlit/FF4B4B" />
+  <img alt="Supabase" title="Supabase" height="38" src="https://cdn.simpleicons.org/supabase/3FCF8E" />
+  <img alt="Git" title="Git" height="38" src="https://cdn.simpleicons.org/git/F05032" />
+  <img alt="GitHub" title="GitHub" height="38" src="https://cdn.simpleicons.org/github/181717" />
 </p>
 
 ## 📌 Featured Projects
@@ -42,18 +50,6 @@ I build machine learning applications and agentic AI systems, with a focus on pr
 
 🧠 **[QueryMind](https://github.com/piyushhh-glitch/QueryMind)** — An agentic database intelligence MCP server that turns natural-language questions into validated SQL, with LangGraph approval workflows and FastMCP tools.
 
-## 📚 Featured Repos
+🐦 **[Flappy Bird — DQN Agent](https://github.com/piyushhh-glitch/Flappy_Bird)** — A Deep Q-Network agent that learns to play Flappy Bird using reinforcement learning, experience replay, epsilon-greedy exploration, and a target network.
 
-🔗 **[Machine Learning Journey](https://github.com/piyushhh-glitch/Machine_Learning)** — Hands-on ML practice with supervised and unsupervised learning, real datasets, SQL analytics, and applied projects.
-
-🧠 **[Deep Learning](https://github.com/piyushhh-glitch/deep_learning)** — PyTorch implementations and experiments in neural networks, computer vision, sequence models, GANs, and transformers.
-
-🤖 **[Agentic AI with Agno](https://github.com/piyushhh-glitch/agentic_agno)** — Examples of agents, multi-agent workflows, tool use, memory, MCP, guardrails, and evaluation.
-
-🌐 **[AI Assistant with Flask](https://github.com/piyushhh-glitch/AI_Assistant_withFlask)** — A Flask and Google Gemini assistant for general questions and email summarization.
-
-📚 **[RAG](https://github.com/piyushhh-glitch/RAG)** — Retrieval-augmented generation experiments and implementations.
-
-⚡ **[FastAPI](https://github.com/piyushhh-glitch/fastapi)** — Practice building APIs with FastAPI.
-
-🎮 **[Reinforcement Learning](https://github.com/piyushhh-glitch/Reinforcement_Learning)** — SARSA and Q-Learning implementations using FrozenLake, CliffWalking, and Taxi environments.
+📄 **[AI Resume ATS](https://github.com/piyushhh-glitch/ai-resume-ats)** — An AI-powered Resume ATS that parses PDFs, matches candidates to job descriptions using NLP and BERT, and generates ATS scores, feedback, and personalized recommendations.
